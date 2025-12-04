@@ -1,0 +1,23 @@
+# Build output
+dist/
+build/
+out/
+
+# Dependencies
+node_modules/
+
+# Generated files
+*.d.ts
+*.tsbuildinfo
+
+# Configuration files
+*.config.js
+
+# Documentation
+README.md
+
+# Environment files
+.env*
+
+# Logs
+*.log

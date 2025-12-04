@@ -1,0 +1,45 @@
+{
+  "name": "wa-havan",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node dist/main/server.js",
+    "dev": "nodemon",
+    "dev:debug": "nodemon --inspect",
+    "build": "tsc --build --verbose",
+    "build:clean": "tsc --build --clean && tsc --build --verbose",
+    "build:watch": "tsc --build --watch",
+    "type-check": "tsc --noEmit",
+    "type-check:watch": "tsc --noEmit --watch",
+    "clean": "rm -rf dist",
+    "prebuild": "npm run clean",
+    "generate-token": "node scripts/generate-token.js",
+    "generate-rsa-keys": "node scripts/generate-rsa-keys.js",
+    "generate-permanent-token": "node scripts/generate-permanent-token.js",
+    "lint": "echo 'Linting not configured yet'",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/jsonwebtoken": "^9.0.10",
+    "axios": "^1.11.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.0"
+  }
+}
